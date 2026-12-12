@@ -1,3 +1,5 @@
+![Ködade](https://raw.githubusercontent.com/Kodade/kodade/main/assets/brand/kodadeapp-header.png)
+
 # Ködade
 
 **Open-source agentic development tools — and the apps & games built with them.**
